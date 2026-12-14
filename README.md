@@ -77,56 +77,74 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/fortinet.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Fortinet">
+    <td width="60" align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/fortinet.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Fortinet">
+    </td>
+    <td width="380" valign="middle">
       <b>Fortinet NSE 1, 2, &amp; 3</b><br>
       <sub>Fortinet &middot; 2026</sub>
     </td>
-    <td width="50%">
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/ruijie.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Ruijie Networks">
+    <td width="60" align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/ruijie.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Ruijie Networks">
+    </td>
+    <td width="380" valign="middle">
       <b>Ruijie RCNA RS &amp; WLAN</b><br>
       <sub>Ruijie Networks &middot; 2026</sub>
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/cisco.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Cisco">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/cisco.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Cisco">
+    </td>
+    <td valign="middle">
       <b>Cisco CCNA NetAcad ITN, SRWE &amp; ENSA</b><br>
       <sub>Cisco &middot; 2024 - 2026</sub>
     </td>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/oracle.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Oracle">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/oracle.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Oracle">
+    </td>
+    <td valign="middle">
       <b>Oracle Cloud Infrastructure Architect Associate</b><br>
       <sub>Oracle &middot; 2026</sub>
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/aws.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="AWS">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/aws.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="AWS">
+    </td>
+    <td valign="middle">
       <b>AWS Cloud Quest: Cloud Practitioner</b><br>
       <sub>AWS &middot; 2026</sub>
     </td>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/blsdm-komdigi.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="BLSDM Komdigi Yogyakarta">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/blsdm-komdigi.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="BLSDM Komdigi Yogyakarta">
+    </td>
+    <td valign="middle">
       <b>Radio Frequency Engineer</b><br>
       <sub>BLSDM Komdigi Yogyakarta &middot; 2025</sub>
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/bnsp.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="BNSP">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/bnsp.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="BNSP">
+    </td>
+    <td valign="middle">
       <b>KKNI Level II - Computer and Network Engineering</b><br>
       <sub>BNSP &middot; 2023</sub>
     </td>
-    <td>
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/cisco.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Cisco">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/cisco.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Cisco">
+    </td>
+    <td valign="middle">
       <b>Introduction to IoT and Digital Transformation</b><br>
       <sub>Cisco &middot; 2026</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/engineering-academy.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="40" align="left" alt="Engineering Academy">
+    <td align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/ghibranesa/portfolio-ghibranesa/main/public/images/skills/engineering-academy.png&w=64&h=64&fit=contain&bg=white&cbg=white&mask=rounded&mrad=14" width="42" alt="Engineering Academy">
+    </td>
+    <td colspan="3" valign="middle">
       <b>Offshore Oil and Gas Processing</b><br>
       <sub>Engineering Academy by Anak Teknik Indonesia &middot; 2024</sub>
     </td>
